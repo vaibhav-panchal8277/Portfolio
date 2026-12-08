@@ -21,6 +21,9 @@ const tiles: { href: string; label: string; icon: LucideIcon; tilt: string; plac
   { href: "/projects/rag-evaluation", label: "RAG evaluation", icon: DatabaseZap, tilt: "8deg", place: "lg:bottom-[9%] lg:right-[14%]" },
 ];
 
+// "AI Engineer | Agentic AI, LLM Systems & Evaluation" -> "AI Engineer" + "Agentic AI, ..."
+const [roleTitle, roleFocus] = site.title.split(" | ");
+
 export default function Hero() {
   return (
     <section className="page grid gap-4 pt-6">
@@ -33,8 +36,15 @@ export default function Hero() {
             <Avatar size={56} />
           </div>
           <h1 className="mb-6">
+            {/* Two short lines so the label stays clear of the floating tiles. */}
             <span data-intro="eyebrow" className="eyebrow mb-4 block">
-              {site.name} · {site.title}
+              {site.name} · {roleTitle}
+              {roleFocus && (
+                <>
+                  <br />
+                  {roleFocus}
+                </>
+              )}
             </span>
             <span data-intro="title" className="display-text mx-auto block max-w-[17ch] text-hero">
               I test AI until it breaks, then{" "}

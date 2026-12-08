@@ -1,6 +1,6 @@
 export const site = {
   name: "Vaibhav Panchal",
-  title: "AI/ML Developer",
+  title: "AI Engineer | Agentic AI, LLM Systems & Evaluation",
   description:
     "AI/ML Developer at TestGrid working on the vision models and tooling behind CoTester. Python, computer vision, LLM systems and AI agent testing.",
   url: "https://portfolio-4gke.vercel.app",

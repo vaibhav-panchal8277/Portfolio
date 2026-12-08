@@ -38,8 +38,10 @@ export default async function OpenGraphImage() {
         />
       )}
       <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
-        <div style={{ display: "flex", fontSize: 30, color: "#ffc861", letterSpacing: 1 }}>
-          {site.title} at TestGrid
+        <div style={{ display: "flex", flexDirection: "column", fontSize: 28, lineHeight: 1.3, color: "#ffc861", letterSpacing: 1 }}>
+          {site.title.split(" | ").map((part) => (
+            <span key={part}>{part}</span>
+          ))}
         </div>
         <div style={{ display: "flex", marginTop: 14, fontSize: 80, fontWeight: 700, lineHeight: 1 }}>
           {site.name}
